@@ -1,23 +1,36 @@
 # Nosense Free
 
-Pixel Worlds icin ucretsiz Nosense istemcisi.
+A free Nosense client for Pixel Worlds.
 
-## Indirme
+## Download
 
-En son surum: [Releases](https://github.com/lerizan/nosense-free/releases/latest) -> `Nosense.exe`
+Latest version: [Releases](https://github.com/lerizan/nosense-free/releases/latest) → `Nosense.exe`
 
-Istemci kendini otomatik gunceller: her acilista bu depodaki en son surume bakar,
-dosyayi yalnizca `github.com` / `release-assets.githubusercontent.com` uzerinden HTTPS ile
-indirir ve `update.json` icindeki SHA-256 + boyut ile dogrular.
+The client automatically checks for updates every time it launches.
 
-## Icerik
+Updates are downloaded securely over HTTPS, exclusively from `github.com` and `release-assets.githubusercontent.com`.
 
-Ucretsiz surumde 48 modul var: ESP, gorsel efektler, hareket (fly, speed, jump hack),
-koruma (GodMode, anti-spike, anti-bounce), HUD, Discord RPC, Auto Attack ve **Auto Farm**
-(Botting > General).
+Downloaded files are verified using the SHA-256 checksum and file size specified in `update.json`.
 
-## Dogrulama
+## Features
 
-Her yayinda `Nosense.exe` dosyasinin SHA-256 degeri release notlarinda ve `update.json`
-icinde yazilidir; indirdiginiz dosyayi `certutil -hashfile Nosense.exe SHA256` ile
-karsilastirabilirsiniz.
+The free version includes **48 modules**, including:
+
+- **ESP** – Enhanced visual information
+- **Visual Effects** – Customizable visual enhancements
+- **Movement** – Fly, Speed, and Jump Hack
+- **Protection** – GodMode, Anti-Spike, and Anti-Bounce
+- **HUD** – Customizable in-game interface
+- **Discord RPC** – Discord Rich Presence integration
+- **Auto Attack** – Automated combat
+- **Auto Farm** – Automated farming (Botting > General)
+
+## File Verification
+
+Each release includes the SHA-256 checksum of `Nosense.exe` in both the release notes and `update.json`.
+
+You can verify the downloaded file using the following Windows command:
+
+`certutil -hashfile Nosense.exe SHA256`
+
+Compare the generated checksum with the official SHA-256 value provided in the release notes to verify file integrity.
